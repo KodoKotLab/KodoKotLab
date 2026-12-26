@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="254" viewBox="0 0 1120 254" role="img" aria-labelledby="title description">
+  <title id="title">KodoKot</title>
+  <desc id="description">Кошачьи следы ведут к лупе. Под ней прячется жук.</desc>
+  <defs>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="10.5" cy="10.5" r="1.45" fill="#424144"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="#1b1a1d"/>
+      <stop offset=".62" stop-color="#1b1a1d" stop-opacity=".93"/>
+      <stop offset=".84" stop-color="#1b1a1d" stop-opacity=".1"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1120" height="254" rx="23"/></clipPath>
+    <path id="K" d="M1 0H50V16H38V51L74 16H63V0H110V16H100L62 52L102 100H113V116H60V100H72L44 66L38 72V100H50V116H1V100H13V16H1Z"/>
+    <path id="o" fill-rule="evenodd" d="M45 31C72 31 89 47 89 75S72 119 45 119S1 103 1 75S18 31 45 31ZM45 49C32 49 25 58 25 75S32 101 45 101S65 92 65 75S58 49 45 49Z"/>
+    <path id="d" fill-rule="evenodd" d="M50 0H87V100H99V116H66L64 106C58 114 49 119 37 119C15 119 1 102 1 75C1 48 16 31 38 31C49 31 57 35 64 43V16H50ZM45 50C32 50 25 59 25 75S32 100 45 100S65 91 65 75S58 50 45 50Z"/>
+    <path id="t" d="M0 34H15V12L38 6V34H62V51H38V89C38 97 41 100 48 100C53 100 58 98 62 96L66 112C60 116 51 119 41 119C23 119 15 110 15 91V51H0Z"/>
+    <g id="paw">
+      <path d="M-14 8C-13 4-9 3-7 0C-2-8 3-8 8 0C10 3 14 4 15 9C16 14 12 17 7 16Q0 14-7 16C-12 17-16 13-14 8Z"/>
+      <ellipse cx="-15" cy="-4" rx="4" ry="6" transform="rotate(-32 -15 -4)"/>
+      <ellipse cx="-6" cy="-13" rx="4.6" ry="6.8" transform="rotate(-9 -6 -13)"/>
+      <ellipse cx="6" cy="-13" rx="4.6" ry="6.8" transform="rotate(9 6 -13)"/>
+      <ellipse cx="15" cy="-4" rx="4" ry="6" transform="rotate(32 15 -4)"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="254" fill="#1b1a1d"/>
+    <rect width="1120" height="254" fill="url(#dots)"/>
+    <rect width="1120" height="254" fill="url(#fade)"/>
+    <g transform="translate(55 66)">
+      <g fill="#f3f2f1">
+        <use xlink:href="#K"/>
+        <use xlink:href="#o" x="116"/>
+        <use xlink:href="#d" x="212"/>
+        <use xlink:href="#o" x="316"/>
+      </g>
+      <g fill="#b9b8bc">
+        <use xlink:href="#K" x="418"/>
+        <use xlink:href="#o" x="534"/>
+        <use xlink:href="#t" x="629"/>
+      </g>
+    </g>
+
+    <use xlink:href="#paw" transform="translate(757 217) rotate(63) scale(.71)" fill="#666569"/>
+    <use xlink:href="#paw" transform="translate(791 168) rotate(24) scale(.81)" fill="#89888d"/>
+    <use xlink:href="#paw" transform="translate(837 152) rotate(38) scale(.88)" fill="#b9b8bc"/>
+
+    <g transform="translate(942 108) rotate(-12)">
+      <g stroke-linecap="round">
+        <path d="M54 54L110 110" stroke="#151417" stroke-width="31"/>
+        <path d="M54 54L110 110" stroke="#dedde0" stroke-width="15"/>
+        <path d="M75 75L112 112" stroke="#77767a" stroke-width="26"/>
+        <path d="M78 72L114 108" stroke="#bebdc0" stroke-width="13"/>
+      </g>
+      <circle r="86" fill="#101012"/>
+      <circle r="80" fill="#bab9bc"/>
+      <circle r="72" fill="#212023"/>
+      <circle r="65" fill="#e2e1e2"/>
+      <path d="M-52 -16Q-41 -46 -11 -53" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+      <g transform="rotate(26)" stroke="#1b1a1d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M-9-20L-18-32M9-20L18-32M-17-7H-26L-34-16M17-7H26L34-16M-19 7H-36M19 7H36M-16 20H-26L-32 31M16 20H26L32 31"/>
+        <path stroke="none" fill="#1b1a1d" d="M-15-16A15 14 0 0 1 15-16ZM-21-10H21V11A21 21 0 0 1-21 11Z"/>
+        <path stroke="#e2e1e2" stroke-width="5" d="M0-12V16"/>
+      </g>
+    </g>
+    <g stroke="#d3d2d4" fill="none" stroke-width="5" stroke-linecap="round">
+      <path d="M1036 67L1059 55M1043 90L1076 89M1040 112L1056 118"/>
+    </g>
+  </g>
+</svg>
